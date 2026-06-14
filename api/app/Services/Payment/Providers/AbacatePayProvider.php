@@ -77,7 +77,6 @@ class AbacatePayProvider implements PaymentProviderInterface {
     }
 
     public function createCreditCardPayment(Payment $payment): array {
-       Log::info($payment);
        
         $product = $this->createProduct($payment);
         $negotiation = $payment->negotiation;

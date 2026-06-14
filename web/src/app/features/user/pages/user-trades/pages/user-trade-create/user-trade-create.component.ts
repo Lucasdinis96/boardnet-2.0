@@ -6,10 +6,11 @@ import { FormArray, FormBuilder, FormControl, FormGroup, ReactiveFormsModule } f
 import { BoardgameService } from '../../../../../boardgame/boardgame.service';
 import { debounceTime } from 'rxjs';
 import { FlashMessageService } from '../../../../../../core/services/flash-message.service';
+import { NgxMaskDirective } from 'ngx-mask';
 
 @Component({
   selector: 'app-user-trade-create',
-  imports: [CommonModule, ReactiveFormsModule],
+  imports: [CommonModule, ReactiveFormsModule, NgxMaskDirective],
   templateUrl: './user-trade-create.component.html',
   styleUrl: './user-trade-create.component.scss',
 })

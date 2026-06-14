@@ -208,6 +208,7 @@ class UserController extends Controller {
     }
 
     public function updateTrade(TradeUpdateRequest $request, Trade $trade) {
+        Log::info($request);
         $trade = $this->tradeService->updateTrade($request->validated(), $trade, $request->file('images'));
 
         if (!$trade) {
