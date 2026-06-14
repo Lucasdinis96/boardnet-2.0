@@ -435,6 +435,48 @@ Os serviços `api` e `web` são executados utilizando o usuário definido pelas 
 
 O Docker Compose utiliza valores padrão (`1000:1000`) quando essas variáveis não são definidas, garantindo compatibilidade com ambientes Linux, Windows e macOS.
 
+### Armazenamento de Imagens
+
+O projeto utiliza a pasta:
+
+```text
+uploads/
+```
+
+para armazenamento persistente das imagens enviadas pelos usuários.
+
+A pasta é montada como volume Docker:
+
+```yaml
+./uploads:/var/www/storage/app/public
+```
+
+Dessa forma:
+
+- As imagens permanecem disponíveis mesmo após a recriação dos containers;
+- O conteúdo não é perdido durante atualizações do ambiente;
+- Os arquivos podem ser acessados diretamente pela aplicação Laravel através do disco público.
+
+#### Importante
+
+A pasta `uploads` não deve ser removida durante a manutenção do ambiente, pois isso resultará na perda das imagens armazenadas.
+
+O comando:
+
+```bash
+docker compose down
+```
+
+não remove os arquivos da pasta.
+
+Por outro lado, a exclusão manual da pasta:
+
+```text
+uploads/
+```
+
+apagará permanentemente todas as imagens armazenadas no ambiente local.
+
 ## Licença
 
 Projeto desenvolvido para fins acadêmicos e de estudo.

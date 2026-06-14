@@ -4,6 +4,7 @@
     flex-direction: column;
     background-color: white;
     width: 50%;
+    max-width: 900px;
     padding-bottom: 10px;
     place-self: center;
     place-items: center;
@@ -16,6 +17,7 @@
     flex-wrap: wrap;
     flex-direction: column;
     width: 50%;
+    max-width: 500px;
     gap: 10px;
 }
 
@@ -61,4 +63,32 @@
 
 .autocomplete input {
   width: 100%;
+}
+
+@media (max-width: 768px) {
+    .register-form {
+        width: 95%;
+        max-width: none;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .form {
+        width: 90%;
+    }
+
+    .form input,
+    .autocomplete input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .form button {
+        width: 100%;
+        max-width: 220px;
+    }
+
+    .register-form h2 {
+        text-align: center;
+    }
 }

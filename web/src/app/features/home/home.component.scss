@@ -4,7 +4,7 @@
     gap: 20px;
     background-color: white;
     height: 100%;
-    width: 70%;
+    width: min(1200px, 95%);
     place-self: center;
     padding: 5px;
     border-radius: 5px;
@@ -21,7 +21,7 @@
 .games {
     display: grid;
     height: fit-content;
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
     gap: 10px;
     width: 80%;
     place-self: center;
@@ -30,8 +30,10 @@
 .game-card {
     background-color: white;
     border: 2px solid transparent;
-    width: 260px;
-    height: 300px;
+    width: 100%;
+    max-width: 260px;
+    height: auto;
+    min-height: 300px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -65,7 +67,7 @@
 .trades {
     display: grid;
     height: fit-content;
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
     gap: 10px;
     width: 80%;
     place-self: center;
@@ -74,8 +76,10 @@
 .trade-card {
     background-color: white;
     border: 2px solid transparent;
-    width: 260px;
-    height: 50%px;
+    width: 100%;
+    max-width: 260px;
+    height: auto;
+    min-height: 300px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -105,4 +109,26 @@
     width: 50%;
     border-radius: 50%;
     height: fit-content;
+}
+
+.games, .trades {
+    justify-items: center;
+}
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 95%;
+        padding: 10px;
+    }
+
+    .welcome {
+        text-align: center;
+    }
+
+    .game-card,
+    .trade-card {
+        max-width: 100%;
+    }
+
 }

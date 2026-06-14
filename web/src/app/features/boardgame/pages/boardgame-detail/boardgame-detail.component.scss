@@ -133,3 +133,58 @@
     padding: 5px;
     box-shadow: 0 4px 10px 0 rgba(0,0,0,0.2);
 }
+
+@media (max-width: 768px) {
+    .detail-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .info,
+    .detail {
+        width: 95%;
+        margin-left: 0;
+        box-sizing: border-box;
+    }
+
+    .info h1 {
+        font-size: 1.8rem;
+        text-align: center;
+        word-break: break-word;
+    }
+
+    .cover {
+        width: 50%;
+        max-width: 160px;
+    }
+
+    .game-detail {
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+    }
+
+    .collection {
+        width: 100%;
+        max-width: 220px;
+    }
+
+    .game-description {
+        width: 100%;
+        box-sizing: border-box;
+        text-align: left;
+    }
+
+    .trade-row {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+
+    .trade-section,
+    .none {
+        align-self: center;
+    }
+}

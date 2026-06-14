@@ -9,8 +9,28 @@
     display: flex;
     flex-direction: column;
     gap: 10px;
+    width: 100%;
+    max-width: 320px;
+}
+
+.form select,
+.form input {
+    width: 100%;
+    box-sizing: border-box;
 }
 
 .card-body button{
     place-self: center;
+}
+
+@media (max-width: 768px) {
+    .card {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 15px;
+    }
+
+    .form {
+        max-width: none;
+    }
 }

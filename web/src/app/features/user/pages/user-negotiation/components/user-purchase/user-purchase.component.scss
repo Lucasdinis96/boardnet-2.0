@@ -96,3 +96,45 @@
 p {
   place-self: center;
 }
+
+@media (max-width: 768px) {
+  .data {
+    flex-direction: column;
+    gap: 0;
+  }
+
+   .detail,
+  .address,
+  .historic {
+    width: 100%;
+    box-sizing: border-box;
+    border-right: none;
+    border-bottom: 1px solid black;
+    text-align: center;
+    gap: 6px;
+  }
+
+  .historic {
+    border-bottom: none;
+  }
+
+  .card {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .detail a,
+  .detail button,
+  .shipped button {
+    align-self: center;
+  }
+
+  .items {
+    text-align: center;
+    box-sizing: border-box;
+  }
+
+  .items span {
+    word-break: break-word;
+  }
+}

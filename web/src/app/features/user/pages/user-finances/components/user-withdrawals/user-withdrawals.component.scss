@@ -67,39 +67,18 @@
   margin-top: 20px;
 }
 
-/* Status */
-
-.status {
-  font-weight: bold;
-}
-
-.status.available {
-  color: #2e7d32;
-}
-
-.status.requested {
-  color: #ef6c00;
-}
-
-.status.paid {
-  color: #1565c0;
-}
-
-.status.cancelled {
-  color: #c62828;
-}
-
 p {
   place-self: center;
   margin: 0;
 }
 
-/* Responsividade */
 
 @media (max-width: 768px) {
   .card {
     flex-direction: column;
     align-items: stretch;
+    box-sizing: border-box;
+    text-align: center;
   }
 
   .data,
@@ -108,6 +87,15 @@ p {
     width: 100%;
     border-right: none;
     border-bottom: 1px solid #ddd;
+    box-sizing: border-box;
+    padding: 12px 0;
+  }
+
+  .data span,
+  .detail span,
+  .historic span {
+    padding: 0 5px;
+    word-break: break-word;
   }
 
   .historic {

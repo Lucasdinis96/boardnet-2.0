@@ -39,7 +39,8 @@
 .game-card {
     background-color: white;
     border: 2px solid transparent;
-    width: 260px;
+    width: 100%;
+    max-width: 260px;
     height: 300px;
     display: flex;
     flex-direction: column;
@@ -69,4 +70,44 @@
 .cover {
     width: 50%;
     height: fit-content;
+}
+
+@media (max-width: 768px) {
+
+    .boardgames-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .filters {
+        width: 90%;
+        position: static;
+    }
+
+    .options {
+        width: 100%;
+    }
+
+    .options input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .games {
+        width: 100%;
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    .game-card {
+        width: 90%;
+        max-width: 320px;
+        height: auto;
+        min-height: 280px;
+    }
+
+    .cover {
+        width: 50%;
+        max-width: 140px;
+    }
 }

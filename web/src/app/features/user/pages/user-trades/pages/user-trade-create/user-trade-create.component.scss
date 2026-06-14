@@ -57,7 +57,8 @@
 
 .search-wrapper {
   position: relative;
-  width: 300px; /* ajuste conforme necessário */
+  width: 100%;
+  max-width: 300px;
 }
 
 .search-wrapper input {
@@ -109,6 +110,59 @@
     width: 200px;
     height: 200px;
     object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .boardgame-group {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .search-wrapper {
+    max-width: none;
+  }
+
+  .boardgame-group input,
+  .boardgame-group button {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .shippingFee {
+    width: 100%;
+  }
+
+  .trade-create {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+  }
+
+  .create-trade-form {
+    width: 100%;
+  }
+
+  .trade-images {
+    width: 100%;
+  }
+
+  .trade-images input[type="file"] {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .image-preview-container {
+    justify-content: center;
+  }
+
+  .preview-item img {
+    width: 160px;
+    height: 160px;
+  }
+
+  .trade-images input[type="file"] {
+    font-size: 12px;
+  }
 }
 
 

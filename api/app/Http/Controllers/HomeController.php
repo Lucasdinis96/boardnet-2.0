@@ -15,13 +15,13 @@ class HomeController extends Controller
         $this->tradeService = $tradeService;
     }
     
-    public function getHomeGames(int $limit = 4) {
+    public function getHomeGames(int $limit = 6) {
         return response()->json([
             'data' => BoardgameGetResource::collection(Boardgame::limit($limit)->orderBy('created_at', 'desc')->get())
         ]);
     }
 
-    public function getHomeTrades(int $limit = 4) {
+    public function getHomeTrades(int $limit = 6) {
         return response()->json([
             'data' => TradeGetResource::collection(Trade::with(['user', 'boardgames', 'images'])->limit($limit)->orderBy('created_at', 'desc')->get())
         ]);
