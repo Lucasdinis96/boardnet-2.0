@@ -2,15 +2,28 @@ header {
     background-color: #000;
     position: sticky;
     top: 0;
-    padding-left: 10px;
-    padding-right: 10px;
+    padding: 0 10px;
     z-index: 1000;
-    height: auto;
 }
+
 .header-content {
     display: flex;
     align-items: center;
     justify-content: space-evenly;
+    gap: 20px;
+}
+
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        justify-content: center;
+        gap: 10px;
+        padding: 10px 0;
+    }
+
+    .logo {
+        display: none;
+    }
 }
 
 

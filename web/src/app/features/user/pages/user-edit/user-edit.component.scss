@@ -8,11 +8,11 @@
 
 .sub-menu{
   display: flex;
-  flex-direction: row;
+  flex-wrap: wrap;
   width: auto ;
   padding: 10px;
   justify-content: center;
-  gap: 10px;
+  gap: 8px;
   border-radius: 5px;
   background-color: white;
   box-shadow: 0 4px 10px 0 rgba(0,0,0,0.2);
@@ -52,4 +52,17 @@
 
 .autocomplete {
   position: relative;
+}
+
+@media (max-width: 768px) {
+
+  .sub-menu {
+    padding: 8px;
+  }
+
+  .section {
+    font-size: 0.9rem;
+    padding: 6px 10px;
+  }
+
 }

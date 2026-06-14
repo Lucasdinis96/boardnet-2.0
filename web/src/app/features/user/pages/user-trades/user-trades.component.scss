@@ -7,15 +7,17 @@
 .trade-grid {
     display: grid;
     height: fit-content;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
     gap: 10px;
     border-radius: 5px;
+    justify-items: center;
 }
 
 .trade-card {
     background-color: white;
     border: 2px solid transparent;
-    width: 260px;
+    width: 100%;
+    max-width: 260px;
     height: 300px;
     display: flex;
     flex-direction: column;
@@ -38,7 +40,7 @@
     flex-direction: column;
     gap: 10px;
     bottom: 0;
-    padding-bottom: 5;
+    padding-bottom: 5px;
     align-items: stretch;
 }
 
@@ -108,4 +110,34 @@
     border-radius: 5px;
     box-shadow: 0 4px 10px 0 rgba(0,0,0,0.2);
     width: fit-content;
+}
+
+@media (max-width: 768px) {
+    .trade-container {
+        width: 100%;
+        align-items: center;
+    }
+
+    .trade-grid {
+        width: 100%;
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    .trade-card {
+        width: 90%;
+        max-width: 320px;
+        height: auto;
+        min-height: 280px;
+        box-sizing: border-box;
+    }
+
+    .cover {
+        width: 45%;
+        max-width: 140px;
+    }
+
+    .title {
+        align-self: center;
+    }
 }

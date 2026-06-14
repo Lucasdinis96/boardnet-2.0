@@ -1,8 +1,8 @@
 .nav {
-    background-color: black;
     display: flex;
     justify-content: center;
-    gap: 10px
+    gap: 10px;
+    flex-wrap: wrap;
 }
 
 .navbar {
@@ -22,4 +22,15 @@
 .navbar.active {
     background-color: #C9A14D;
     color: black;
+}
+
+@media (max-width: 768px) {
+    .nav {
+        gap: 5px;
+    }
+
+    .navbar {
+        padding: 6px 8px;
+        font-size: 14px;
+    }
 }

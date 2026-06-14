@@ -3,6 +3,7 @@ import { Component, EventEmitter, inject, Output } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { AuthService } from '../../../core/services/auth.service';
 import { Router } from '@angular/router';
+import { FlashMessageService } from '../../../core/services/flash-message.service';
 
 @Component({
   selector: 'app-login-modal',
@@ -14,6 +15,7 @@ import { Router } from '@angular/router';
 export class LoginComponent {
 
   private authService = inject(AuthService);
+  private flashMessage = inject(FlashMessageService)
   private router = inject(Router);
 
   @Output() close = new EventEmitter<void>();
@@ -31,14 +33,15 @@ export class LoginComponent {
       email: this.email,
       password: this.password
     }).subscribe({
-      next: () => {
+      next: (response) => {
         this.loading = false;
         this.close.emit();
+        this.flashMessage.success(response.message)
         this.router.navigate(['/user']);
       },
-      error: () => {
+      error: (response) => {
         this.loading = false;
-        this.error = 'Login inválido';
+        this.flashMessage.error(response.error.message);
       }
     });
   }

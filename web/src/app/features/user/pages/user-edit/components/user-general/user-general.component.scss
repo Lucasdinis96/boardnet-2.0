@@ -14,16 +14,13 @@
     width: 80%;
 }
 
-.send-btn {
-    border: none;
-    background-color: rgb(58, 58, 255);
-    border-radius: 5px;
-    padding: 5px;
-    color: white;
+.general-form input {
+    width: 100%;
+    box-sizing: border-box;
 }
 
-.send-btn:hover {
-    background-color: rgb(39, 39, 255);
+.general-form button {
+    place-self: center;
 }
 
 .formInput {
@@ -34,3 +31,14 @@
   width: 100%;
 }
 
+@media (max-width: 768px) {
+    .content {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 15px;
+    }
+
+    .general-form {
+        width: 100%;
+    }
+}

@@ -9,6 +9,7 @@
 .sub-menu{
   display: flex;
   flex-direction: row;
+  flex-wrap: wrap;
   width: fit-content;
   padding: 10px;
   justify-content: center;
@@ -52,4 +53,15 @@
 
 .autocomplete {
   position: relative;
+}
+
+@media (max-width: 768px) {
+  .edit-content {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .sub-menu {
+    max-width: 100%;
+  }
 }

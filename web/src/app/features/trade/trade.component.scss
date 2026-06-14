@@ -83,3 +83,33 @@
     border-radius: 50%;
     height: fit-content;
 }
+
+@media (max-width: 768px) {
+
+    .trades-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .filters {
+        width: 90%;
+        position: static;
+    }
+
+    .options {
+        width: 100%;
+    }
+
+    .trades {
+        width: 90%;
+        grid-template-columns: 1fr;
+    }
+
+    .trade-card {
+        width: 100%;
+    }
+
+    .cover {
+        width: 35%;
+    }
+}

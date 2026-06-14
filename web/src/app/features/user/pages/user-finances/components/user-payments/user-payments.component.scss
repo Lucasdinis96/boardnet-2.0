@@ -88,3 +88,36 @@
 p {
   place-self: center;
 }
+
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+  }
+
+  .data,
+  .detail,
+  .historic {
+    width: 100%;
+    box-sizing: border-box;
+    border-right: none;
+    border-bottom: 1px solid black;
+    padding: 12px 0;
+  }
+
+  .data span,
+  .detail span,
+  .historic span {
+    padding: 0 5px;
+  }
+
+  .historic {
+    border-bottom: none;
+  }
+
+  .detail a {
+    align-self: center;
+  }
+}

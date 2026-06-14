@@ -83,6 +83,8 @@
     padding: 5px;
     border-radius: 5px;
     box-shadow: 0 4px 10px 0 rgba(0,0,0,0.2);
+    width: 100%;
+    overflow: hidden;
 }
 
 .installments {
@@ -140,4 +142,76 @@ h2 {
 
 .begin {
     width: 40%;
+}
+
+.payment select,
+.installments select {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+    .main-container {
+        align-content: initial;
+        align-items: center;
+        width: 100%;
+    }
+
+    .container {
+        flex-direction: column;
+        width: 95%;
+        align-items: center;
+    }
+
+    .cart-items,
+    .checkout {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .item {
+        width: 100%;
+        box-sizing: border-box;
+        justify-content: space-between;
+    }
+
+    .data {
+        width: auto;
+        flex: 1;
+    }
+
+    .remove {
+        justify-content: center;
+    }
+
+    .payment,
+    .value,
+    .address,
+    .finish {
+        width: 100%;
+        box-sizing: border-box;
+        overflow: hidden;
+    }
+
+    .payment select,
+    .installments select {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .payment,
+    .address,
+    .value,
+    .finish {
+        width: 100%;
+        min-width: 0;
+    }
+
+    select {
+        width: 100%;
+        min-width: 0;
+    }
 }

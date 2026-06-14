@@ -1,5 +1,4 @@
 .security-form {
-  width: auto;
   display: flex;
   flex-wrap: wrap;
   flex-direction: column;
@@ -11,6 +10,7 @@
 
 .security-form button {
   place-self: center;
+  gap: 20px;
 }
 
 .password-form {
@@ -27,6 +27,16 @@
   width: 80%;
 }
 
+.delete-form span {
+  text-align: center;
+}
+
+.password-form input,
+.delete-form input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
 .autocomplete {
   position: relative;
 }
@@ -37,4 +47,22 @@
 
 .formInput input {
   width: 100%;
+}
+
+@media (max-width: 768px) {
+  .security-form {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px;
+  }
+
+  .password-form,
+  .delete-form {
+    width: 100%;
+  }
+
+  .security-form h2,
+  .delete-form span {
+    text-align: center;
+  }
 }
