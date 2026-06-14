@@ -24,6 +24,7 @@ class TradeUpdateRequest extends FormRequest
         return [
             'title' => 'sometimes|string|max:255',
             'description' => 'sometimes|string|max:5000',
+            'shipping_fee' => 'sometimes',
             'boardgames' => 'sometimes|array',
             'boardgames.*.boardgame_id' => 'sometimes|int',
             'boardgames.*.value' => 'sometimes|numeric|min:0',

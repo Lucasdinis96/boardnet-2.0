@@ -20,6 +20,7 @@ class TradeDetailResource extends JsonResource
             'id' => $this->id,
             'title' => $this->title,
             'description' => $this->description,
+            'shipping_fee' => $this->shipping_fee,
             'user' => UserGetResource::make($this->whenLoaded('user')),
             'boardgames' => BoardgameGetResource::collection($this->whenLoaded('boardgames')),
             'images' => $this->whenLoaded('images')

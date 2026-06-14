@@ -92,6 +92,21 @@ services:
       - "6379:6379"
     networks:
       - app-network
+  
+  ngrok:
+    image: ngrok/ngrok:latest
+    container_name: ngrok
+    restart: unless-stopped
+    command:
+      - http
+      - nginx:80
+      - --host-header=api.localhost
+    environment:
+      NGROK_AUTHTOKEN: ${NGROK_AUTHTOKEN}
+    networks:
+      - app-network
+    depends_on:
+      - nginx
 
 networks:
   app-network:

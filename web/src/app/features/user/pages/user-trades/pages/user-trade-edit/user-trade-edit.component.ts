@@ -5,10 +5,11 @@ import { UserService } from '../../../../services/user.service';
 import { FormArray, FormBuilder, FormGroup, ReactiveFormsModule } from '@angular/forms';
 import { BoardgameService } from '../../../../../boardgame/boardgame.service';
 import { FlashMessageService } from '../../../../../../core/services/flash-message.service';
+import { NgxMaskDirective } from 'ngx-mask';
 
 @Component({
   selector: 'app-user-trade-edit',
-  imports: [CommonModule, ReactiveFormsModule],
+  imports: [CommonModule, ReactiveFormsModule, NgxMaskDirective],
   templateUrl: './user-trade-edit.component.html',
   styleUrl: './user-trade-edit.component.scss',
 })
@@ -25,6 +26,7 @@ export class UserTradeEditComponent {
   editTradeForm = this.fb.group({
     title: [''],
     description: [''],
+    shippingFee: ['0'],
     boardgames: this.fb.array([])
   });
   tradeId!: number;
@@ -51,7 +53,8 @@ export class UserTradeEditComponent {
       this.primaryImageId = primary?.id ?? null;
       this.editTradeForm.patchValue({
         title: trade.title,
-        description: trade.description
+        description: trade.description,
+        shippingFee: trade.shipping_fee
       });
       
       this.cdr.detectChanges();
@@ -107,6 +110,7 @@ export class UserTradeEditComponent {
     const id = Number(this.route.snapshot.paramMap.get('id'));
     formData.append('title', formValue.title ?? '');
     formData.append('description', formValue.description ?? '');
+    formData.append('shipping_fee', formValue.shippingFee ?? '')
     formValue.boardgames?.forEach((boardgame: any, index: number) => {
       formData.append(`boardgames[${index}][boardgame_id]`, boardgame.boardgame_id);
       formData.append(`boardgames[${index}][value]`,boardgame.value ?? '');

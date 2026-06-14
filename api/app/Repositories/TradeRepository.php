@@ -117,6 +117,7 @@ class TradeRepository {
             $trade->update([
                 'title' => $tradeData['title'] ?? $trade->title,
                 'description' => $tradeData['description'] ?? $trade->description,
+                'shipping_fee' => $tradeData['shipping_fee'] ?? $trade->shipping_fee
             ]);
         }
 
