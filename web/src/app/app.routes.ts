@@ -11,6 +11,8 @@ import { TradeDetailComponent } from './features/trade/pages/trade-detail/trade-
 import { NEGOTIATION_ROUTES } from './features/negotiation/negotiation.routes';
 import { ContactUsComponent } from './features/contact-us/contact-us.component';
 import { RegisterSucessComponent } from './features/auth/register-sucess/register-sucess.component';
+import { ForgotPasswordComponent } from './features/auth/forgot-password/forgot-password.component';
+import { ResetPasswordComponent } from './features/auth/reset-password/reset-password.component';
 
 export const routes: Routes = [
      {
@@ -31,6 +33,14 @@ export const routes: Routes = [
           path: 'register-sucess',
           component: RegisterSucessComponent
      },
+     {
+          path: 'forgot-password',
+          component: ForgotPasswordComponent
+          },
+          {
+          path: 'reset-password',
+          component: ResetPasswordComponent
+          },
      {
           path: 'verifyEmail/:token',
           component: VerifyEmailComponent

@@ -82,4 +82,17 @@ export class AuthService {
     return !!this.getToken();
   }
 
+  forgotPassword(email: string) {
+    return this.api.post<any>('auth/forgot-password', { email });
+  }
+
+  resetPassword(data: {
+    token: string;
+    email: string;
+    password: string;
+    password_confirmation: string;
+  }) {
+    return this.api.post<any>('auth/reset-password', data);
+  }
+
 }
