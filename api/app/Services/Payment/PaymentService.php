@@ -13,7 +13,6 @@ use App\Repositories\Negotiation\NegotiationRepository;
 use App\Repositories\Payment\PaymentRepository;
 use App\Services\Negotiation\NegotiationEventService;
 use App\Services\Payment\Contracts\PaymentProviderInterface;
-use Illuminate\Support\Facades\Log;
 
 class PaymentService {
 

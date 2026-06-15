@@ -3,7 +3,6 @@
 namespace App\Repositories\Cart;
 
 use App\Models\CartItem;
-use Illuminate\Support\Facades\Log;
 
 class CartItemRepository {
 
@@ -12,6 +11,10 @@ class CartItemRepository {
             'cart_id' => $cartId,
             'trade_item_id' => $tradeItemId
         ])->exists();
+    }
+
+    public function findFirst (int $cartId) {
+        return CartItem::where('cart_id', $cartId)->first();
     }
 
     public function create(array $data): CartItem {

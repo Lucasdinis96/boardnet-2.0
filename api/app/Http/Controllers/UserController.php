@@ -21,7 +21,6 @@ use App\Traits\ApiResponse;
 use Exception;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Hash;
-use Illuminate\Support\Facades\Log;
 use Illuminate\Validation\Rule;
 use Illuminate\View\View;
 
@@ -208,7 +207,6 @@ class UserController extends Controller {
     }
 
     public function updateTrade(TradeUpdateRequest $request, Trade $trade) {
-        Log::info($request);
         $trade = $this->tradeService->updateTrade($request->validated(), $trade, $request->file('images'));
 
         if (!$trade) {

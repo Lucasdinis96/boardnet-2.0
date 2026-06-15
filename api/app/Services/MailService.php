@@ -5,7 +5,6 @@ namespace App\Services;
 use App\Mail\VerifyEmail;
 use App\Mail\ResetPassword;
 use Illuminate\Support\Facades\Crypt;
-use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Mail;
 
 class MailService {

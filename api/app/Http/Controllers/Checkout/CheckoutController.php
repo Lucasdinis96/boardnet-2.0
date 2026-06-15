@@ -7,7 +7,6 @@ use App\Models\User;
 use App\Services\Checkout\CheckoutService;
 use App\Services\Negotiation\NegotiationEventService;
 use Illuminate\Http\Request;
-use Illuminate\Support\Facades\Log;
 
 class CheckoutController extends Controller {
 

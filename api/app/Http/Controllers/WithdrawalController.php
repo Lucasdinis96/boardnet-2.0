@@ -8,7 +8,6 @@ use App\Models\Withdrawal;
 use App\Support\PaginatedResource;
 use App\Traits\ApiResponse;
 use Exception;
-use Illuminate\Support\Facades\Log;
 use Symfony\Component\HttpKernel\Exception\HttpException;
 
 class WithdrawalController extends Controller

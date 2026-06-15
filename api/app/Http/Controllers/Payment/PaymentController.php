@@ -7,7 +7,6 @@ use App\Http\Controllers\Controller;
 use App\Models\Negotiation;
 use App\Services\Payment\PaymentService;
 use Illuminate\Http\Request;
-use Illuminate\Support\Facades\Log;
 
 class PaymentController extends Controller {
 

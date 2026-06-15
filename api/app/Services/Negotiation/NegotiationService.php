@@ -7,7 +7,6 @@ use App\Models\Negotiation;
 use App\Models\User;
 use App\Repositories\Negotiation\NegotiationRepository;
 use Exception;
-use Illuminate\Support\Facades\Log;
 
 class NegotiationService {
 
