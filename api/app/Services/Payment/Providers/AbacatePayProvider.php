@@ -6,7 +6,6 @@ use App\Enums\PaymentMethod;
 use App\Models\Payment;
 use App\Services\Payment\Contracts\PaymentProviderInterface;
 use Illuminate\Support\Facades\Http;
-use Illuminate\Support\Facades\Log;
 
 class AbacatePayProvider implements PaymentProviderInterface {
 

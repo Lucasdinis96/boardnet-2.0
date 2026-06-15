@@ -9,7 +9,6 @@ use App\Services\Negotiation\NegotiationService;
 use App\Support\PaginatedResource;
 use App\Traits\ApiResponse;
 use Illuminate\Http\Request;
-use Illuminate\Support\Facades\Log;
 
 class NegotiationController extends Controller {
 

@@ -3,7 +3,6 @@
 namespace App\Repositories\Payment;
 
 use App\Models\Payment;
-use Illuminate\Support\Facades\Log;
 
 class PaymentRepository {
 

@@ -2,11 +2,9 @@
 
 namespace App\Services;
 
-use App\Http\Requests\Trade\TradeUpdateRequest;
 use App\Http\Resources\Trade\TradeDetailResource;
 use App\Models\Trade;
 use App\Repositories\TradeRepository;
-use Illuminate\Support\Facades\Log;
 
 
 class TradeService {
@@ -30,7 +28,6 @@ class TradeService {
     }
 
     public function updateTrade(array $data, Trade $trade) {
-        Log::info($data);
         $tradeData = [
             'id' => $trade->id,
             'title' => $data['title'] ?? null,

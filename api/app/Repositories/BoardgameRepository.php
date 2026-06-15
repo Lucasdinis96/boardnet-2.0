@@ -3,7 +3,6 @@
 namespace App\Repositories;
 
 use App\Models\Boardgame;
-use Illuminate\Support\Facades\Log;
 
 class BoardgameRepository {
     

@@ -8,7 +8,6 @@ use App\Models\User;
 use App\Repositories\Cart\CartItemRepository;
 use App\Repositories\Cart\CartRepository;
 use Exception;
-use Illuminate\Support\Facades\Log;
 
 class CartService {
 
@@ -26,6 +25,7 @@ class CartService {
         $cart = $this->getCart($user);
         $tradeItem = TradeItem::findOrFail($tradeItemId);
         $exists = $this->cartItemRepository->exists($cart['cart']['id'], $tradeItemId);
+        $differentSeller = $this->cartItemRepository->findFirst($cart['cart']['id']);
         
         if ($tradeItem->trade->user_id === $user->id) {
             throw new Exception('Você não pode comprar seu próprio item!');
@@ -37,6 +37,10 @@ class CartService {
 
         if ($exists) {
             throw new Exception('Item já adicionado ao carrinho.');
+        }
+
+        if ($tradeItem->trade->user_id !== $differentSeller->tradeItem->trade->user_id) {
+            throw new Exception('Seu carrinho possui itens de outro vendedor.');
         }
 
         $cart = $this->cartRepository->getOrCreate($user);

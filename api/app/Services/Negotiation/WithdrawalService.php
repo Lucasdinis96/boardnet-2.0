@@ -5,7 +5,6 @@ namespace App\Services\Negotiation;
 use App\Enums\WithdrawalStatus;
 use App\Models\Negotiation;
 use App\Models\Withdrawal;
-use Illuminate\Support\Facades\Log;
 
 class WithdrawalService
 {

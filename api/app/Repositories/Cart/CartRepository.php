@@ -4,7 +4,6 @@ namespace App\Repositories\Cart;
 
 use App\Models\Cart;
 use App\Models\User;
-use Illuminate\Support\Facades\Log;
 
 class CartRepository {
 
