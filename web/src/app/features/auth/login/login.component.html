@@ -20,7 +20,9 @@
         placeholder="Senha"
         required
       />
-      <a class="forgot" href="">Esqueci minha senha!</a>
+      <a class="forgot" routerLink="/forgot-password" (click)="onClose()">
+        Esqueci minha senha!
+      </a>
       <div class="buttons">
         <button class="btn login" type="submit" [disabled]="loading">
           {{ loading ? 'Entrando...' : 'Entrar' }}
