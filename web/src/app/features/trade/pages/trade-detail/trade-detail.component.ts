@@ -36,7 +36,7 @@ export class TradeDetailComponent {
     }
     this.service.addCart(payload).subscribe({
       next: (response) => {this.flashMessage.success(response.message)},
-      error: (response) => {this.flashMessage.warning(response.error.message)}
+      error: (response) => {this.flashMessage.warning('Faça o login ou Registre-se para comprar este jogo!')}
     })
   }
 
