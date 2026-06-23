@@ -5,6 +5,7 @@
         <div class="trade-detail">
             <span>Vendedor - {{ trade.user.name }}</span>
             <span>Cidade: {{ trade.user.city_state }}</span>
+            <span>Valor do frete: {{ trade.shipping_fee ? ('R$ ' + trade.shipping_fee) : 'Frete Grátis' }}</span>
             <a class="btn-green" href="https://wa.me/{{ trade.user.phone }}" target="_blank">Entre em contato</a>
         </div>
         <div class="btn-yellow">

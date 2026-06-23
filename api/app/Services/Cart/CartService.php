@@ -39,7 +39,7 @@ class CartService {
             throw new Exception('Item já adicionado ao carrinho.');
         }
 
-        if ($tradeItem->trade->user_id !== $differentSeller->tradeItem->trade->user_id) {
+        if (isset($differentSeller) && $tradeItem->trade->user_id !== $differentSeller->tradeItem->trade->user_id) {
             throw new Exception('Seu carrinho possui itens de outro vendedor.');
         }
 
